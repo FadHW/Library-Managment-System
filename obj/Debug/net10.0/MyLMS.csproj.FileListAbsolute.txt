@@ -1,0 +1,15 @@
+E:\A_Non Programic foldters\LMS\MyLMS\MyLMS\bin\Debug\net10.0\MyLMS.exe
+E:\A_Non Programic foldters\LMS\MyLMS\MyLMS\bin\Debug\net10.0\MyLMS.deps.json
+E:\A_Non Programic foldters\LMS\MyLMS\MyLMS\bin\Debug\net10.0\MyLMS.runtimeconfig.json
+E:\A_Non Programic foldters\LMS\MyLMS\MyLMS\bin\Debug\net10.0\MyLMS.dll
+E:\A_Non Programic foldters\LMS\MyLMS\MyLMS\bin\Debug\net10.0\MyLMS.pdb
+E:\A_Non Programic foldters\LMS\MyLMS\MyLMS\obj\Debug\net10.0\MyLMS.GeneratedMSBuildEditorConfig.editorconfig
+E:\A_Non Programic foldters\LMS\MyLMS\MyLMS\obj\Debug\net10.0\MyLMS.AssemblyInfoInputs.cache
+E:\A_Non Programic foldters\LMS\MyLMS\MyLMS\obj\Debug\net10.0\MyLMS.AssemblyInfo.cs
+E:\A_Non Programic foldters\LMS\MyLMS\MyLMS\obj\Debug\net10.0\MyLMS.csproj.CoreCompileInputs.cache
+E:\A_Non Programic foldters\LMS\MyLMS\MyLMS\obj\Debug\net10.0\MyLMS.sourcelink.json
+E:\A_Non Programic foldters\LMS\MyLMS\MyLMS\obj\Debug\net10.0\MyLMS.dll
+E:\A_Non Programic foldters\LMS\MyLMS\MyLMS\obj\Debug\net10.0\refint\MyLMS.dll
+E:\A_Non Programic foldters\LMS\MyLMS\MyLMS\obj\Debug\net10.0\MyLMS.pdb
+E:\A_Non Programic foldters\LMS\MyLMS\MyLMS\obj\Debug\net10.0\MyLMS.genruntimeconfig.cache
+E:\A_Non Programic foldters\LMS\MyLMS\MyLMS\obj\Debug\net10.0\ref\MyLMS.dll
